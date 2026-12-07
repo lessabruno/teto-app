@@ -1,3 +1,13 @@
+<p>
+  <a href="https://appteto.com.br">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://appteto.com.br/imprensa/arquivos/logo-teto-claro.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://appteto.com.br/imprensa/arquivos/logo-teto.svg">
+      <img alt="Teto" src="https://appteto.com.br/imprensa/arquivos/logo-teto.svg" height="48">
+    </picture>
+  </a>
+</p>
+
 # Teto — Controle de Gastos do Cartão (Android)
 
 O **Teto** é um aplicativo Android que anota os gastos do cartão de crédito automaticamente a partir das notificações que o próprio banco já envia no celular — **sem senha de banco, sem Open Finance e sem servidor**.
